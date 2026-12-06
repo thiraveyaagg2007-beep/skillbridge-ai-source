@@ -1,0 +1,4 @@
+project_id = "skillbridge-ai"
+
+[functions.gemini-coach]
+verify_jwt = false
